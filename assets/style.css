@@ -489,3 +489,17 @@ td.num{font-family:var(--mono);font-variant-numeric:tabular-nums;white-space:now
   .theme-toggle{display:none}
   .brand > span{font-size:17px !important}
 }
+
+/* Comparison table on the TRIRIGA vs Maximo page. On phones the three columns
+   are too narrow to read side by side, so each row stacks: the topic, then each
+   system's entry under its own small label. Wider screens keep the table. */
+@media (max-width:700px){
+  .table-scroll:has(table.compare){overflow-x:visible}
+  table.compare{min-width:0}
+  table.compare thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  table.compare tbody tr{display:block;padding:12px 0;border-bottom:1px solid var(--rule-2)}
+  table.compare tbody th,table.compare td{display:block;border-bottom:0;padding:3px 0}
+  table.compare tbody th{color:var(--ink);font-size:14px}
+  table.compare td::before{content:attr(data-label);display:block;
+    font:600 12.5px/1.4 var(--sans);color:var(--accent);margin-top:6px}
+}

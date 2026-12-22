@@ -23,16 +23,16 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
 <!-- Search engines -->
-<title>TRIRIGA to Maximo Migration: Lease Data | Plumbline</title>
-<meta name="description" content="IBM TRIRIGA support ends 30 September 2027. Lease data is the part of the migration that fails quietly. How to move it with evidence.">
+<title>TRIRIGA End of Support 2027: Migration Dates | Plumbline</title>
+<meta name="description" content="TRIRIGA end of support, upgrade paths and lease data: dates, Sustained Support, dual support to 30 April 2029, and what lease customers should check.">
 <link rel="canonical" href="https://plumblinelease.com/migration">
 <meta name="robots" content="index, follow">
 
 <!-- Link previews in Slack, LinkedIn, iMessage and so on -->
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Plumbline">
-<meta property="og:title" content="TRIRIGA to Maximo Migration: Lease Data | Plumbline">
-<meta property="og:description" content="IBM TRIRIGA support ends 30 September 2027. Lease data is the part of the migration that fails quietly. How to move it with evidence.">
+<meta property="og:title" content="TRIRIGA End of Support 2027: Migration Dates | Plumbline">
+<meta property="og:description" content="TRIRIGA end of support, upgrade paths and lease data: dates, Sustained Support, dual support to 30 April 2029, and what lease customers should check.">
 <meta property="og:url" content="https://plumblinelease.com/migration">
 <meta property="og:image" content="https://plumblinelease.com/assets/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -53,6 +53,33 @@
 
 <link rel="stylesheet" href="assets/style.css">
 <script src="assets/site.js" defer></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "TRIRIGA end of support in 2027: migration dates, upgrade paths and lease data",
+  "description": "TRIRIGA end of support, upgrade paths and lease data: dates, Sustained Support, dual support to 30 April 2029, and what lease customers should check.",
+  "datePublished": "2026-11-02",
+  "dateModified": "2026-12-21",
+  "mainEntityOfPage": "https://plumblinelease.com/migration",
+  "author": {
+    "@type": "Organization",
+    "name": "Plumbline",
+    "url": "https://plumblinelease.com/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Plumbline",
+    "url": "https://plumblinelease.com/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://plumblinelease.com/assets/logo-512.png",
+      "width": 512,
+      "height": 512
+    }
+  }
+}
+</script>
 </head>
 <body>
 
@@ -88,6 +115,7 @@
   <div class="wrap">
     <p class="eyebrow">The IBM TRIRIGA<sup>&reg;</sup> migration</p>
     <h1>A migration moves your errors at speed, and gives them a fresh timestamp</h1>
+    <p class="heading-label" style="margin-top:14px">IBM TRIRIGA<sup>&reg;</sup> software end of support: 30 September 2027, and the move to IBM Maximo<sup>&reg;</sup> Real Estate and Facilities</p>
     <p class="lede">Systems migrate. Data does not validate itself. If a rent was
     abstracted wrong in 2019, it arrives in the new system on day one, and now it carries
     the authority of a freshly loaded record.</p>
@@ -96,7 +124,7 @@
 
 <section class="band tint">
   <div class="wrap">
-    <h2>The dates every IBM TRIRIGA<sup>&reg;</sup> customer is working to</h2>
+    <h2>TRIRIGA end of support and end of life: the dates</h2>
     <div class="grid g3" style="margin-top:32px">
       <div class="card edge-accent">
         <span class="stat-label">End of support</span>
@@ -121,7 +149,7 @@
     IBM's own page before relying on them for planning.</p>
     <p style="margin-top:22px">IBM names IBM Maximo<sup>&reg;</sup> Real Estate and
     Facilities as the designated upgrade path. For a plain language comparison of the
-    two platforms, read <a href="tririga-vs-maximo">TRIRIGA vs Maximo</a>. For the lease
+    two platforms, read <a href="tririga-vs-maximo">how IBM TRIRIGA<sup>&reg;</sup> software and Maximo REF compare</a>. For the lease
     fields and a plan in five phases, use the
     <a href="tririga-to-maximo-ref-lease-data-migration-checklist">TRIRIGA to Maximo REF
     lease data migration checklist</a>.</p>
@@ -129,6 +157,43 @@
 </section>
 
 <section class="band">
+  <div class="wrap">
+    <h2>Upgrade paths from TRIRIGA to Maximo REF</h2>
+    <p>IBM names IBM Maximo<sup>&reg;</sup> Real Estate and Facilities 9.x, part of IBM Maximo Application
+    Suite 9.x, as the designated upgrade path for IBM TRIRIGA<sup>&reg;</sup>. IBM's documentation says the
+    application upgrade path depends on your source application version and on whether you use
+    the Lease module.<a href="#m1"><sup>[1]</sup></a><a href="#m2"><sup>[2]</sup></a></p>
+    <ul style="margin-top:18px">
+      <li>Customers who do not use the Lease module have a one-step application upgrade path
+      after they migrate or upgrade to Maximo Real Estate and Facilities Platform 9.2.</li>
+      <li>Customers who use the Lease module have a one-step or multi-step path. From IBM
+      TRIRIGA Application 11.2 or later, the upgrade is one step. From an application earlier
+      than 11.2, it takes several steps through intermediate versions, because Patch Helper
+      workflows must run after specific versions.</li>
+      <li>Customers who stay on TRIRIGA or the TRIRIGA Application Suite after 30 September 2027
+      move to IBM Sustained Support for up to five years. Customers who have migrated to Maximo
+      Application Suite parts get dual support for up to 19 months beyond the base support end
+      date, and IBM states that dual support under the Maximo Application Suite licence is no
+      longer available from 30 April 2029.</li>
+    </ul>
+    <p style="margin-top:18px">For the supported versions and platform requirements that apply to
+    your environment, check <a href="https://www.ibm.com/docs/en/masv-and-l/maximo-ref/cd?topic=umrefa-application-upgrade-paths-maximo-real-estate-facilities-platform-92">IBM's
+    documentation on application upgrade paths</a> and IBM's
+    <a href="https://www.ibm.com/support/pages/supported-versions-ibm-tririga-products">supported
+    versions for IBM TRIRIGA products</a>. Whichever path applies, each upgrade step is a point
+    where lease records are transformed, so the lease data deserves a check against the source
+    documents. The <a href="tririga-to-maximo-ref-lease-data-migration-checklist">TRIRIGA to
+    Maximo REF lease data migration checklist</a> sets out that check in five phases.</p>
+    <ol class="fine" style="margin-top:18px;padding-left:20px">
+      <li id="m1">IBM Support, <a href="https://www.ibm.com/support/pages/maximo-real-estate-and-facilities-evolution-tririga">Maximo Real Estate and Facilities (The Evolution of TRIRIGA)</a>.</li>
+      <li id="m2">IBM Documentation, <a href="https://www.ibm.com/docs/en/masv-and-l/maximo-ref/cd?topic=umrefa-application-upgrade-paths-maximo-real-estate-facilities-platform-92">Application upgrade paths with Maximo Real Estate and Facilities Platform 9.2</a>.</li>
+    </ol>
+    <p class="fine">IBM dates and upgrade paths are taken from IBM's published pages as of December 2026. Confirm
+    against IBM's own pages before relying on them for planning.</p>
+  </div>
+</section>
+
+<section class="band tint">
   <div class="wrap">
     <h2>Why lease data is the part that fails quietly</h2>
     <dl class="rail">
@@ -166,7 +231,7 @@
   </div>
 </section>
 
-<section class="band tint">
+<section class="band">
   <div class="wrap">
     <h2>How we fit a migration programme</h2>
     <div class="grid g3" style="margin-top:32px">
